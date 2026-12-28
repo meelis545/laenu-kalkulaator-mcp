@@ -1,0 +1,25 @@
+{
+  "name": "laenu-kalkulaator",
+  "version": "1.0.0",
+  "description": "Calculate Estonian notary fees with VAT and compare loan offers by total cost and KKM (APR).",
+  "author": {
+    "name": "Credit Season OÜ",
+    "email": "kalkulaator@creditseason.com",
+    "url": "https://laenu-kalkulaator.ee/mcp-server/"
+  },
+  "homepage": "https://laenu-kalkulaator.ee/mcp-server/",
+  "repository": "https://github.com/meelis545/laenu-kalkulaator-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "estonia",
+    "loan-calculator",
+    "notary-fees",
+    "apr",
+    "estonian",
+    "russian",
+    "streamable-http"
+  ],
+  "logo": "icon.png"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ee.laenu-kalkulaator/mcp-server",
+  "title": "Laenu-kalkulaator.ee — Estonian Loan and Notary Fee Calculator",
+  "description": "Calculate Estonian notary fees with VAT and compare loan offers by total cost and KKM (APR).",
+  "version": "1.0.0",
+  "websiteUrl": "https://laenu-kalkulaator.ee/mcp-server/",
+  "repository": {
+    "url": "https://github.com/meelis545/laenu-kalkulaator-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://laenu-kalkulaator.ee/laenu-kalkulaator-mcp-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://laenu-kalkulaator.ee/mcp"
+    }
+  ]
+}
