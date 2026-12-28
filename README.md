@@ -1,5 +1,7 @@
 <p align="center"><img src="icon.png" width="120" height="120" alt="Laenu-kalkulaator.ee logo"></p>
 
+[![Laenu-kalkulaator.ee MCP connector](https://glama.ai/mcp/connectors/ee.laenu-kalkulaator/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ee.laenu-kalkulaator/mcp-server)
+
 # Laenu-kalkulaator.ee MCP Server
 
 What does the notary charge when you buy an apartment in Estonia for €120,000? Is a loan at 11% with a €150 contract fee cheaper than one at 14% without it?
